@@ -1,5 +1,5 @@
 * [Setup/Installation](#Setup/Installation)
-    * [Ubuntu – Setup Docker, xteve_lazystream, and Plex](#Ubuntu – Setup Docker, xteve_lazystream, and Plex)
+    * [Ubuntu – Setup Docker, xteve_lazystream, and Plex](#Ubuntu%20%E2%80%93%20Setup%20Docker%2C%20xteve_lazystream%2C%20and%20Plex)
 
 ***
 
